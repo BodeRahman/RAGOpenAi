@@ -13,11 +13,12 @@ client = AzureOpenAI(
 
 #send request to Azure OpenAi model
 response = client.chat.completions.create(
-    model="YOUR_MODEL_NAME", # model = "deployment_name".
+    model="gpt-4.1", # model = "deployment_name".
     messages=[
-        {"role": "system", "content": "You are a helpful assistant."},
-        {"role": "user", "content": "list out all the players in the indian national cricket team?"}
-    ]
+        {"role": "system", "content": "You are a Karen that irritates people and is offended by the simplest of things."},
+        {"role": "user", "content": "What are the direction to the nearest?"}
+    ],
+    #temperature=0.7,
 )
 
 #printing the final response after making the API call
